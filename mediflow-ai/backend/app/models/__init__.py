@@ -1,0 +1,31 @@
+from app.models.entities import (
+    Appointment,
+    AvailabilitySlot,
+    Base,
+    Conversation,
+    ConversationMessage,
+    Department,
+    Doctor,
+    Escalation,
+    HospitalFAQ,
+    Patient,
+    StaffUser,
+    new_id,
+    utcnow,
+)
+
+__all__ = [
+    "Appointment",
+    "AvailabilitySlot",
+    "Base",
+    "Conversation",
+    "ConversationMessage",
+    "Department",
+    "Doctor",
+    "Escalation",
+    "HospitalFAQ",
+    "Patient",
+    "StaffUser",
+    "new_id",
+    "utcnow",
+]
